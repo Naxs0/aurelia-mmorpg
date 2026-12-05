@@ -1,4 +1,4 @@
-# MMORPG Layer
+# AURELIA MMORPG
 
 Mod de Fabric para **Minecraft 26.3** que convierte el juego en un MMORPG: niveles, oficios, armas con habilidades,
 mazmorras, poblados, monturas y una historia propia, "La Cadena de Aurelia".
@@ -17,7 +17,7 @@ Las versiones están en **[Releases](../../releases)**.
 ## Actualizar
 
 No hace falta hacer nada: al abrir Minecraft, si hay una versión nueva aparece arriba del menú principal el botón
-**"Actualizar MMORPG Layer"**. Un clic, cierras el juego y al volver a abrirlo ya está instalada.
+**"Actualizar AURELIA MMORPG"**. Un clic, cierras el juego y al volver a abrirlo ya está instalada.
 
 ## Licencia
 
