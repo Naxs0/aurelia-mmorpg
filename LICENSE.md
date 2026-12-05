@@ -1,18 +1,18 @@
-# Licencia de uso de MMORPG Layer
+# Licencia de uso de AURELIA MMORPG
 
 Copyright © 2026 NAXSO. Todos los derechos reservados.
 
-"MMORPG Layer" (el "Mod") comprende los archivos del mod y todo su contenido: código, texturas, modelos, sonidos y
+"AURELIA MMORPG" (el "Mod") comprende los archivos del mod y todo su contenido: código, texturas, modelos, sonidos y
 pistas de sonido, animaciones, cinemáticas, textos, la historia "La Cadena de Aurelia", sus personajes y nombres, y la
 documentación. El Mod no se vende: se licencia gratis bajo estas condiciones. Usarlo implica aceptarlas.
 
 ## 1. Lo que SÍ puedes hacer
 
 - **Descargar e instalar** el Mod gratis, desde su fuente oficial
-  (<https://github.com/Naxs0/mmorpg-layer/releases>), para jugar.
+  (<https://github.com/Naxs0/aurelia-mmorpg/releases>), para jugar.
 - **Usarlo en servidores**, públicos o privados, con los jugadores que quieras.
 - **Grabar y publicar** vídeos, directos, capturas y reseñas en los que aparezca el Mod, también monetizados, siempre
-  que digas que es "MMORPG Layer, de NAXSO".
+  que digas que es "AURELIA MMORPG, de NAXSO".
 - **Incluirlo en un modpack** solo si el modpack lo descarga de la fuente oficial (o de una página oficial del Mod) en
   lugar de llevar una copia del archivo, y se nombra al autor.
 
@@ -25,10 +25,10 @@ documentación. El Mod no se vende: se licencia gratis bajo estas condiciones. U
   para cualquiera de esos fines, salvo en lo que la ley aplicable permita expresamente.
 - **Extraer y reutilizar su contenido** (texturas, modelos, animaciones, cinemáticas, historia, personajes, textos,
   código) en otros mods, juegos, paquetes de recursos o proyectos.
-- **Hacerlo pasar por tuyo**, quitar este aviso o usar el nombre "MMORPG Layer" o el de su autor para otro proyecto o
+- **Hacerlo pasar por tuyo**, quitar este aviso o usar el nombre "AURELIA MMORPG" o el de su autor para otro proyecto o
   de forma que confunda sobre su origen.
 
-Para pedir permiso, abre una incidencia ("issue") en <https://github.com/Naxs0/mmorpg-layer>.
+Para pedir permiso, abre una incidencia ("issue") en <https://github.com/Naxs0/aurelia-mmorpg>.
 
 ## 3. Componentes de terceros
 
@@ -60,7 +60,7 @@ cada versión del Mod se rige por la licencia que la acompaña.
 
 ## English summary
 
-Copyright © 2026 NAXSO. All rights reserved. You may download MMORPG Layer for free from its official source, play it,
+Copyright © 2026 NAXSO. All rights reserved. You may download AURELIA MMORPG for free from its official source, play it,
 use it on public or private servers, make (also monetized) videos and streams with credit, and include it in modpacks
 that download it from the official source. You may NOT re-upload or redistribute it, sell it, modify it or make
 derivative works, reuse its content (textures, models, story, characters, code) elsewhere, or claim it as your own
